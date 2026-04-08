@@ -1,0 +1,1 @@
+# -Pegar-Itens-modo-Shared
